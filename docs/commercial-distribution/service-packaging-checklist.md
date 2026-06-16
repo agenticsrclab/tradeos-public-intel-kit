@@ -1,8 +1,8 @@
 # Service Packaging Checklist
 
 Use this checklist before publishing a TradeOS-backed intelligence service to
-Virtuals ACP, AntSeed, x402 directories, Agentic.Market-style discovery, or any
-agent marketplace.
+Virtuals ACP, AntSeed, x402 directories, Agentic.Market-style discovery, NEAR
+Intents-adjacent apps, or any agent marketplace.
 
 ## 1. Pick A Narrow First Product
 
@@ -81,6 +81,7 @@ Each commercial channel needs slightly different packaging:
 | Listing page | human buyers and SEO/crawler context |
 | Directory submission bundle | manual marketplace submission |
 | Service manifest | ACP-style offering and resource sync |
+| Read-only intent context contract | NEAR Intents apps, wallets, agents, and solvers that need preflight or route intelligence |
 
 All artifacts should preserve the safety boundary and link to docs rather than
 embedding private configuration.

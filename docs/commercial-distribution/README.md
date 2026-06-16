@@ -14,6 +14,12 @@ They are based on the TradeOS field setup reviewed on June 7, 2026:
 - generated marketplace submission bundles for x402 directories and agent-skill
   marketplaces.
 
+NEAR Intents is a newer integration target in this repo. Use the NEAR Intents
+field guide as a current launch checklist for read-only preflight, route
+context, status monitoring, and asset-dossier products around intent flows.
+The reusable distribution artifact builders live in
+`packages/near-intents-distribution`.
+
 Live proof is now part of the builder pitch.
 [Platform Pulse](https://tradeos.tech/market) shows feedback-loop activity,
 x402 challenge demand, source attribution by human/API/agent/automation, and
@@ -106,6 +112,7 @@ TradeOS/x402 or enterprise access instead of stretching public quota or DTI.
 | [AntSeed](antseed-field-guide.md) | AI Agent or OpenAI-compatible provider service | Provider pricing and USDC settlement | AntSeed calls a TradeOS read-only agent runtime. |
 | [x402 / Agentic.Market](x402-agentic-market-field-guide.md) | HTTP pay-per-call APIs and discoverable paid resources | HTTP 402, exact payment, facilitator verification | x402 gateway protects fixed-price intelligence endpoints. |
 | [Official MCP Registry](mcp-registry-field-guide.md) | Agent-host discovery for local MCP tools | Metadata registry; paid access remains x402/API entitlement | Public MCP package exposes bounded reads and feedback, then points premium workflows to paid TradeOS boundaries. |
+| [NEAR Intents](near-intents-field-guide.md) | Read-only data intelligence around intent-aware apps, wallets, agents, distribution channels, and solvers | TradeOS paid/API/x402 for intelligence; 1Click/app fees or solver spread stay separate | Adapter returns preflight, route context, status analytics, and asset dossiers while NEAR Intents or the partner app handles execution. |
 
 ## Shared Architecture
 
@@ -156,10 +163,13 @@ Public docs must not include:
 2. [x402 / Agentic.Market Field Guide](x402-agentic-market-field-guide.md)
 3. [Virtuals ACP Field Guide](virtuals-acp-field-guide.md)
 4. [AntSeed Field Guide](antseed-field-guide.md)
-5. [Official MCP Registry Field Guide](mcp-registry-field-guide.md)
+5. [NEAR Intents Field Guide](near-intents-field-guide.md)
+6. [Official MCP Registry Field Guide](mcp-registry-field-guide.md)
 
 Start with x402 when the product is a simple paid HTTP endpoint. Use Virtuals
 ACP when a buyer agent needs to hire the service as a job with escrow and a
 deliverable. Use AntSeed when the product should appear as an AI Agent or
-OpenAI-compatible provider. Use the Official MCP Registry when the goal is
-agent-host discovery of a local MCP adapter, not marketplace payment.
+OpenAI-compatible provider. Use NEAR Intents when the product needs read-only
+intelligence around cross-chain intent flows without becoming the signer,
+solver, or custodian. Use the Official MCP Registry when the goal is agent-host
+discovery of a local MCP adapter, not marketplace payment.

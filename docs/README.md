@@ -153,7 +153,8 @@ Start with the path that matches what you are trying to do.
 - [Earn as a Builder: Commercial Distribution Field Guides](commercial-distribution/README.md):
   sanitized setup guides for packaging TradeOS-backed intelligence into paid
   services, workflows, agents, vertical apps, and marketplace listings on
-  Virtuals ACP, AntSeed, x402 directories, and Agentic.Market-style discovery.
+  Virtuals ACP, AntSeed, x402 directories, Agentic.Market-style discovery, and
+  NEAR Intents-adjacent data intelligence surfaces.
 - [Access And Payments](access-and-payments.md): free public usage, earned app
   quota, quota review requests, starter ask quota, DTI credits, x402, and
   paid TradeOS surfaces.

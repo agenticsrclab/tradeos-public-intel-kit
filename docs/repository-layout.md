@@ -46,6 +46,7 @@ TradeOS intelligence API
 | `packages/cockpit-core` | Symbol Cockpit packet, recommendation card, bot preflight, recipes, IDs, and scoring contracts. |
 | `packages/policy-core` | Approval requests, kill switch, feasibility policy, account gates, and execution actionability. |
 | `packages/tradeos-connectors` | TradeOS public-intel aggregation and Venice/OpenAI-compatible action-agent connector. |
+| `packages/near-intents-distribution` | NEAR Intents-adjacent SKU catalog, x402 discovery, OpenAPI, agent-skill, listing, and sample artifact builders. |
 
 Keep shared contracts in `packages/` when more than one app or module needs the
 same behavior. Keep app-specific orchestration in `apps/`.
@@ -158,6 +159,7 @@ npm run briefing-bot -- brief
 | Change the cockpit UI or API route | `apps/symbol-cockpit/src/web`, `apps/symbol-cockpit/src/api`, e2e tests |
 | Add notification delivery behavior | `modules/notification-router`, `modules/ops-dashboard`, cockpit runtime tests |
 | Add a model-provider integration | `packages/tradeos-connectors`, `examples/`, setup docs |
+| Add a distribution artifact for NEAR Intents | `packages/near-intents-distribution`, `docs/commercial-distribution/near-intents-field-guide.md` |
 
 Default rule: keep credentials, account state, private strategy, exchange keys,
 and model keys server-side. Browser code should call a builder-owned backend,

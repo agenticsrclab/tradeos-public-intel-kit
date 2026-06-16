@@ -11,6 +11,7 @@
     "packages/cockpit-core",
     "packages/policy-core",
     "packages/tradeos-connectors",
+    "packages/near-intents-distribution",
     "packages/mcp-server",
     "modules/feasibility",
     "modules/ea-risk",

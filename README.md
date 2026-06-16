@@ -71,6 +71,7 @@ TradeOS packages intelligence as product layers, not only as raw datasets:
 | DTI credit unlock SKUs | Refresh boost, symbol pack, history window, evidence depth, Token Discovery detail, Fusion Signal detail, Review Lab passes, and AskTradeOS question packs | Human Data Intel Credits for temporary public GUI depth, public Ask packs, or read-only Review Lab access |
 | Private intelligence passes | `private_30m`, `private_1h`, and `private_4h` private dashboard windows | Exact x402 pay-per-view sessions for private intelligence surfaces |
 | Agent/API/x402 data SKUs | Agent router, Venice raw inference, Venice intel router, token risk, token discovery, risk-gated discovery, signal quality, signal evidence packs, fusion snapshots/history, Market Pulse Pro/team, VPIN stress, dataset concierge, and package scoping | Paid or reviewed production access for builders, agents, marketplaces, and API consumers |
+| NEAR Intents-adjacent x402 wrappers | risk preflight, route context, asset dossier, status monitor, liquidity caveats, solver readiness, and dataset scope | Same read-only SKU family packaged for intent-aware apps; x402 pays for intelligence only, while NEAR Intents or the partner app handles execution |
 
 Keep the boundary explicit in builder products. Human DTI credits do not unlock
 paid API scale, x402 calls, alert delivery, exports, automation, custody,
@@ -177,8 +178,9 @@ Local modules -> feasibility, EA/risk, execution adapters, ops dashboard
   challenges as interest signals; only verified/completed payments are revenue.
 - **Distribute commercially**: use the commercial field guides to package
   TradeOS-backed intelligence on Virtuals ACP, AntSeed, x402 directories, and
-  Agentic.Market-style discovery without publishing private keys or live
-  provider secrets.
+  Agentic.Market-style discovery, plus NEAR Intents-adjacent preflight and
+  route-context surfaces, without publishing private keys or live provider
+  secrets.
 - **Sell privacy as the feature**: ship a cockpit that customers can run on
   their own box, with their own model key, exchange keys, approval policy,
   portfolio context, and audit logs.

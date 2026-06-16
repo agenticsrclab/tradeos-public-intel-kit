@@ -1,0 +1,30 @@
+{
+  "name": "@tradeos/near-intents-distribution",
+  "version": "0.1.0",
+  "description": "NEAR Intents x402 distribution metadata for TradeOS read-only intelligence SKUs.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "tradeos-near-intents-distribution": "dist/cli.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "devDependencies": {
+    "vitest": "^4.1.8"
+  }
+}
